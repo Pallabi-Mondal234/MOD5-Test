@@ -1,0 +1,10 @@
+uuid: a9a5e5c1-ea9b-4a5d-91a4-4e8c9e74b346
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: pQP5iQy4SdhAMVcjDUncCfkJmTofnHVtXrsMzx4k6Yk
+id: basic
+label: 'Basic block'
+revision: false
+description: 'A basic block contains a title and a body.'

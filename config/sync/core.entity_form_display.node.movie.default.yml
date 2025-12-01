@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.movie.field_cta_button
     - field.field.node.movie.field_description
     - field.field.node.movie.field_movie_image
+    - field.field.node.movie.field_pop_up_link_text
     - field.field.node.movie.field_premiere
     - field.field.node.movie.field_release_date
     - image.style.thumbnail
@@ -49,6 +50,14 @@ content:
     settings:
       progress_indicator: throbber
       preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_pop_up_link_text:
+    type: string_textfield
+    weight: 127
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_premiere:
     type: options_select

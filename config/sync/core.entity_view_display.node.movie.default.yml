@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.movie.field_cta_button
     - field.field.node.movie.field_description
     - field.field.node.movie.field_movie_image
+    - field.field.node.movie.field_pop_up_link_text
     - field.field.node.movie.field_premiere
     - field.field.node.movie.field_release_date
     - image.style.movie_banner_2560x700
@@ -46,6 +47,14 @@ content:
         attribute: eager
     third_party_settings: {  }
     weight: 102
+    region: content
+  field_pop_up_link_text:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 107
     region: content
   field_premiere:
     type: list_default

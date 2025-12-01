@@ -1,0 +1,71 @@
+uuid: f1443f6b-1c03-46d1-984c-402a6d436743
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.movie.field_cta_button
+    - field.field.node.movie.field_description
+    - field.field.node.movie.field_movie_image
+    - field.field.node.movie.field_premiere
+    - field.field.node.movie.field_release_date
+    - image.style.movie_banner_2560x700
+    - node.type.movie
+  module:
+    - datetime
+    - image
+    - options
+    - text
+    - user
+id: node.movie.default
+targetEntityType: node
+bundle: movie
+mode: default
+content:
+  field_cta_button:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_movie_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: movie_banner_2560x700
+      image_loading:
+        attribute: eager
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_premiere:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_release_date:
+    type: datetime_default
+    label: hidden
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

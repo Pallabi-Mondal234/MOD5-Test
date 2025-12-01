@@ -1,0 +1,20 @@
+uuid: d0b93b62-dfc8-44b0-9d2c-fcb91a25a172
+langcode: en
+status: true
+dependencies:
+  module:
+    - datetime
+    - node
+id: node.field_release_date
+field_name: field_release_date
+entity_type: node
+type: datetime
+settings:
+  datetime_type: datetime
+module: datetime
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

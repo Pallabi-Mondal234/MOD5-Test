@@ -1,0 +1,39 @@
+uuid: f3d1dd9a-b598-484f-a2ad-078ed4f3ae01
+langcode: en
+status: true
+dependencies:
+  config:
+    - image.style.banner_image_1440x700
+    - image.style.movie_banner_2560x700
+  theme:
+    - custom_theme
+id: banner_image
+label: 'Banner Image '
+image_style_mappings:
+  -
+    image_mapping_type: image_style
+    image_mapping: movie_banner_2560x700
+    breakpoint_id: custom_theme.extra_large
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_image_1440x700
+    breakpoint_id: custom_theme.large
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_image_1440x700
+    breakpoint_id: custom_theme.medium
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_image_1440x700
+    breakpoint_id: custom_theme.small
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: banner_image_1440x700
+    breakpoint_id: custom_theme.extra_small
+    multiplier: 1x
+breakpoint_group: custom_theme
+fallback_image_style: banner_image_1440x700

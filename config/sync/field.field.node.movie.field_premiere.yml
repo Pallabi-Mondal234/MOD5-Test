@@ -1,0 +1,21 @@
+uuid: ebf7dbeb-4219-4e8b-9333-f065fa6799b3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_premiere
+    - node.type.movie
+  module:
+    - options
+id: node.movie.field_premiere
+field_name: field_premiere
+entity_type: node
+bundle: movie
+label: Premiere
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

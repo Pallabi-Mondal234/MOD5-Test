@@ -1,0 +1,15 @@
+uuid: be95ed99-2a87-47a0-9f6d-58db02e88502
+langcode: en
+status: true
+dependencies: {  }
+name: movie_banner_2560x700
+label: 'Movie Banner (2560X700)'
+effects:
+  2749d35f-45a8-4e4f-8cb1-5305b47ddcdd:
+    uuid: 2749d35f-45a8-4e4f-8cb1-5305b47ddcdd
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 2560
+      height: 900
+      anchor: center-center

@@ -1,0 +1,15 @@
+uuid: bedf334d-950f-45d8-9d62-4cec71f7e844
+langcode: en
+status: true
+dependencies: {  }
+name: movie_card_400x400
+label: 'Movie Card(300X200)'
+effects:
+  ab34e344-403e-4c46-8527-58d2f1f6cc62:
+    uuid: ab34e344-403e-4c46-8527-58d2f1f6cc62
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 300
+      height: 200
+      anchor: center-center

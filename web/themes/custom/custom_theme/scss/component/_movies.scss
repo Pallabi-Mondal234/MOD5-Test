@@ -1,0 +1,82 @@
+@use '../abstract' as *;
+
+.movie {
+  background-color: $movie-bg;
+  padding: $spacing-xl $spacing-xxl;
+}
+
+.movie-card {
+  position: relative;
+  height: 14rem;
+  color: $brand-secondary-color;
+  transition: 0.3s ease-in;
+
+  &__poster {
+    width: 100%;
+    height: 100%;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__details {
+    position: absolute;
+    inset: 0;
+    background-color: $accent-color;
+    visibility: hidden;
+    opacity: 0.5;
+  }
+
+  &__title {
+    position: absolute;
+    left: $spacing-lg;
+    bottom: $spacing-lg;
+    color: $brand-secondary-color;
+    width: 50%;
+    visibility: visible !important;
+
+    h3 {
+      letter-spacing: 0.2rem;
+    }
+  }
+
+  &__schedule {
+    position: absolute;
+    left: $spacing-lg;
+    top: $spacing-lg;
+    line-height: 1;
+  }
+
+  &__date {
+    position: absolute;
+    top: $spacing-lg;
+    right: $spacing-lg;
+    line-height: 1;
+    text-align: center;
+
+    &::after {
+      position: absolute;
+      bottom: -0.75rem;
+      content: "";
+      height: 3px;
+      width: 50%;
+      background-color: $brand-secondary-color;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+
+  &__day {
+    font-size: 4rem;
+    color: $brand-secondary-color;
+  }
+
+  &:hover {
+    .movie-card__details {
+      visibility: visible;
+    }
+  }
+}

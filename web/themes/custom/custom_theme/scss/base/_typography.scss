@@ -1,0 +1,24 @@
+@use '../abstract' as *;
+@use '../base/fonts';
+
+body,html {
+  font-family: $font-base;
+  font-weight: 200;
+  overflow-x: hidden;
+  background-color: $brand-secondary-color;
+}
+@media (max-width: $breakpoint-lg) {
+  body,html {
+    font-size: $font-lg;
+  }
+}
+@media (max-width: $breakpoint-md) {
+  body,html {
+    font-size: $font-md;
+  }
+}
+@media (max-width: $breakpoint-sm) {
+  body,html {
+    font-size: $font-sm;
+  }
+}

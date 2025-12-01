@@ -1,0 +1,25 @@
+# Main theme library.
+global:
+  css:
+    theme:
+      css/main.css: { }
+
+slicker:
+  css:
+    theme:
+      https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css: { type: external }
+      https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css: {type: external}
+  js:
+    https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js: { type: external }
+
+movies:
+  css:
+    theme:
+      css/movies.css: {}
+  js:
+    js/slider.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/once 
+    - custom_theme/slicker

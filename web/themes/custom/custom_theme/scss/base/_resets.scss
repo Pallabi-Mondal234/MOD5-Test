@@ -1,0 +1,37 @@
+@use '../abstract' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding-left: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+h3 {
+  font-size: 1.3rem;
+}
+p {
+  color: $text-color;
+  font-weight: 100;
+}
+
+body {
+  color: $brand-secondary-color;
+}
+
+main {
+  padding: 2.2rem 0;
+}

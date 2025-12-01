@@ -1,0 +1,15 @@
+uuid: 8397121d-490d-42f8-b7ed-401c70dd7809
+langcode: en
+status: true
+dependencies: {  }
+name: banner_image_1440x700
+label: 'Banner Image (1440X700)'
+effects:
+  1d90d97a-ad9b-4cd9-a3f6-6a29c21e3f37:
+    uuid: 1d90d97a-ad9b-4cd9-a3f6-6a29c21e3f37
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1440
+      height: 900
+      anchor: center-center

@@ -1,0 +1,30 @@
+uuid: f4af3b9a-4f03-45ca-88b8-3dfa1c603d9a
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.movie.field_cta_button
+    - field.field.node.movie.field_description
+    - field.field.node.movie.field_movie_image
+    - field.field.node.movie.field_premiere
+    - field.field.node.movie.field_release_date
+    - node.type.movie
+  module:
+    - user
+id: node.movie.teaser
+targetEntityType: node
+bundle: movie
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_cta_button: true
+  field_description: true
+  field_movie_image: true
+  field_premiere: true
+  field_release_date: true

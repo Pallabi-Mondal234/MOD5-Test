@@ -1,0 +1,120 @@
+@use '../abstract' as *;
+
+.movie-slider {
+  width: 100vw;
+  margin-left: calc((100% - 100vw) / 2);
+  margin-top: 0;
+}
+
+.banner-content {
+  position: relative;
+  text-align: center;
+
+  &__info {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  h2 {
+    padding: $spacing-xl;
+    transition: 0.3s ease-in;
+    width: 55rem;
+
+    a {
+      font-size: 3rem;
+      color: $brand-secondary-color;
+      text-transform: uppercase;
+    }
+  }
+
+  .cta-btn {
+    text-transform: uppercase;
+    border: 1px solid $brand-secondary-color;
+    border-radius: 0;
+    color: $brand-secondary-color;
+    transition: 0.3s ease-in;
+
+    &:hover {
+      background-color: $brand-secondary-color;
+      color: $text-color;
+    }
+  }
+}
+
+.slick-arrow {
+  position: absolute;
+  z-index: 2;
+  font-size: 3rem;
+  color: $brand-secondary-color;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  &.slick-disabled {
+    opacity: 0.5;
+  }
+  &.arrow-right {
+    left: 96%;
+  }
+}
+
+.slick-dots {
+  bottom: $spacing-xxl !important;
+
+  li {
+    button {
+      &::before {
+        content: "";
+      }
+    }
+
+    border-bottom: 2px solid $brand-secondary-color;
+    opacity: 0.5;
+  }
+
+  .slick-active {
+    border-bottom: 2px solid $accent-color;
+    opacity: 1;
+  }
+}
+
+@media (max-width: $breakpoint-sm) {
+  .banner-content__info {
+    h2 {
+      a {
+        font-size: 2rem;
+      }
+    }
+  }
+
+  .slick-arrow {
+    &.arrow-right {
+      left: 92%;
+    }
+  }
+}
+
+@media (max-width: $breakpoint-xs) {
+  .banner-content {
+    &__info {
+      h2 {
+        a {
+          font-size: 1.5rem;
+        }
+      }
+      .cta-btn {
+        font-size: 0.8rem;
+      }
+    }
+
+  }
+
+  .slick-arrow {
+    font-size: 2rem;
+
+    &.arrow-right {
+      left: 90%;
+    }
+  }
+}

@@ -1,37 +1,37 @@
 {#
 /**
- * @file
- * Theme override to display all the fields in a row.
- *
- * Available variables:
- * - view: The view in use.
- * - fields: A list of fields, each one contains:
- *   - content: The output of the field.
- *   - raw: The raw data for the field, if it exists. This is NOT output safe.
- *   - class: The safe class ID to use.
- *   - handler: The Views field handler controlling this field.
- *   - inline: Whether or not the field should be inline.
- *   - wrapper_element: An HTML element for a wrapper.
- *   - wrapper_attributes: List of attributes for wrapper element.
- *   - separator: An optional separator that may appear before a field.
- *   - label: The field's label text.
- *   - label_element: An HTML element for a label wrapper.
- *   - label_attributes: List of attributes for label wrapper.
- *   - label_suffix: Colon after the label.
- *   - element_type: An HTML element for the field content.
- *   - element_attributes: List of attributes for HTML element for field content.
- *   - has_label_colon: A boolean indicating whether to display a colon after
- *     the label.
- *   - element_type: An HTML element for the field content.
- *   - element_attributes: List of attributes for HTML element for field content.
- * - row: The raw result from the query, with all data it fetched.
- *
- * @see template_preprocess_views_view_fields()
- */
+* @file
+* Theme override to display all the fields in a row.
+*
+* Available variables:
+* - view: The view in use.
+* - fields: A list of fields, each one contains:
+* - content: The output of the field.
+* - raw: The raw data for the field, if it exists. This is NOT output safe.
+* - class: The safe class ID to use.
+* - handler: The Views field handler controlling this field.
+* - inline: Whether or not the field should be inline.
+* - wrapper_element: An HTML element for a wrapper.
+* - wrapper_attributes: List of attributes for wrapper element.
+* - separator: An optional separator that may appear before a field.
+* - label: The field's label text.
+* - label_element: An HTML element for a label wrapper.
+* - label_attributes: List of attributes for label wrapper.
+* - label_suffix: Colon after the label.
+* - element_type: An HTML element for the field content.
+* - element_attributes: List of attributes for HTML element for field content.
+* - has_label_colon: A boolean indicating whether to display a colon after
+* the label.
+* - element_type: An HTML element for the field content.
+* - element_attributes: List of attributes for HTML element for field content.
+* - row: The raw result from the query, with all data it fetched.
+*
+* @see template_preprocess_views_view_fields()
+*/
 #}
 {% set release_date = row._entity.field_release_date.value|striptags|date('U') %}
-
-<div class="movie-card">
+{% set nid = row._entity.id() %}
+<div class="movie-card" data-bs-toggle="modal" data-bs-target="#movieModal-{{ nid }}">
 
   <div class="movie-card__poster">
     {{ fields.field_movie_image.content }}
@@ -50,4 +50,29 @@
 
   </div>
 
+</div>
+
+{# Popup Features #}
+
+<div class="modal fade" id="movieModal-{{ nid }}" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content movie__content">
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="close"></button>
+      <div class="movie__content__header">
+        <ul class="movie__content__actions d-flex gap-2">
+          <li><a href={{ path('entity.node.canonical', {'node':nid }) }} target="_blank"><i class="bi bi-heart-fill"></i></a></li>
+          <li><a href={{ path('entity.node.canonical', {'node':nid }) }} target="_blank"><i class="bi bi-chat-right-fill"></i></a></li>
+          <li><a href={{ path('entity.node.canonical', {'node':nid }) }} target="_blank"><i class="bi bi-share-fill"></i></a></li>
+        </ul>
+        <h3 class="movie__content__title">{{ fields.title.content }}</h3>
+        <div class="movie__content__date d-inline-block">({{ release_date|date('Y') }}) </div>
+      </div>
+      <div class="movie__content__image">{{ fields.field_movie_image.content }}</div>
+      <div class="modal-body movie__content__body">
+        <div class="movie__content__description">{{ fields.field_description.content}}</div>
+        <a href={{ path('entity.node.canonical', {'node':nid }) }} class="btn" target="_blank"><i
+            class="bi bi-play-fill"></i>{{ fields.field_pop_up_link_text.content }}</a>
+      </div>
+    </div>
+  </div>
 </div>

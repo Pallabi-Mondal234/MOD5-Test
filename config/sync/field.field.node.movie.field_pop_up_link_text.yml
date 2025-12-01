@@ -1,0 +1,19 @@
+uuid: c4587bea-875f-44f4-899f-8821ce5d8e1d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pop_up_link_text
+    - node.type.movie
+id: node.movie.field_pop_up_link_text
+field_name: field_pop_up_link_text
+entity_type: node
+bundle: movie
+label: 'Pop Up Link Text'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
